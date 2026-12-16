@@ -1,0 +1,385 @@
+:root {
+    --bs-primary: #7350c9;
+    --bs-primary-rgb: 115, 80, 201;
+    --bs-secondary: #f3b66e;
+    --bs-secondary-rgb: 243, 182, 110;
+    --bs-light: #f5f2fb;
+    --bs-light-rgb: 245, 242, 251;
+    --bs-dark: #211d35;
+    --bs-dark-rgb: 33, 29, 53;
+    --bs-body-color: #211d35;
+    --soft: #efe8fc;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+a {
+    text-decoration: none;
+}
+
+.btn {
+    border-radius: 50rem;
+    padding: .65rem 1.2rem;
+    font-weight: 600;
+    transition: all .28s ease;
+}
+
+.btn-primary {
+    --bs-btn-bg: var(--bs-primary);
+    --bs-btn-border-color: var(--bs-primary);
+    --bs-btn-hover-bg: #5836ab;
+    --bs-btn-hover-border-color: #5836ab;
+    --bs-btn-active-bg: #5836ab;
+    --bs-btn-active-border-color: #5836ab;
+}
+
+.btn-secondary {
+    --bs-btn-color: #211d35;
+    --bs-btn-bg: var(--bs-secondary);
+    --bs-btn-border-color: var(--bs-secondary);
+    --bs-btn-hover-color: #211d35;
+    --bs-btn-hover-bg: #ffca89;
+    --bs-btn-hover-border-color: #ffca89;
+    --bs-btn-active-bg: #ffca89;
+    --bs-btn-active-border-color: #ffca89;
+}
+
+.btn-outline-primary {
+    --bs-btn-color: var(--bs-primary);
+    --bs-btn-border-color: var(--bs-primary);
+    --bs-btn-hover-bg: var(--bs-primary);
+    --bs-btn-hover-border-color: var(--bs-primary);
+    --bs-btn-active-bg: var(--bs-primary);
+    --bs-btn-active-border-color: var(--bs-primary);
+}
+
+.btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 10px 22px #7350c938;
+}
+
+.btn:active {
+    transform: scale(.97);
+}
+
+a:focus-visible, button:focus-visible, input:focus-visible {
+    outline: 3px solid #f3b66e;
+    outline-offset: 3px;
+}
+
+.navbar-eventify, .footer {
+    background: var(--bs-dark);
+}
+
+.navbar-eventify .nav-link {
+    position: relative;
+    padding: .55rem .8rem !important;
+    border-radius: 8px;
+    color: #f1edf9;
+    transition: background .25s ease;
+}
+
+.navbar-eventify .nav-link:hover {
+    background: #7350c94d;
+    color: white;
+}
+
+.navbar-eventify .nav-link::after {
+    content: "";
+    position: absolute;
+    left: .8rem;
+    right: .8rem;
+    bottom: 4px;
+    height: 2px;
+    background: var(--bs-secondary);
+    transform: scaleX(0);
+    transition: transform .25s ease;
+}
+
+.navbar-eventify .nav-link:hover::after {
+    transform: scaleX(1);
+}
+
+.hero-section {
+    padding: 80px 0;
+    background: linear-gradient(125deg, #211d35f5, #5c439dd9 56%, #211d35ef), url('https://images.unsplash.com/photo-1459749411175-04bf5292ceea?auto=format&fit=crop&w=1800&q=80') center/cover;
+}
+
+.hero-pill, .eyebrow {
+    display: inline-block;
+    font-size: .8rem;
+    font-weight: 700;
+    border-radius: 30px;
+    padding: 6px 14px;
+}
+
+.hero-pill {
+    background: #ffffff1f;
+    color: #ffe1b9;
+    border: 1px solid #ffffff35;
+}
+
+.hero-title {
+    font-size: clamp(2.3rem, 5vw, 3.85rem);
+    font-weight: 800;
+    line-height: 1.12;
+}
+
+.hero-title span {
+    color: var(--bs-secondary);
+}
+
+.hero-showcase-card {
+    background: #ffffff18;
+    border: 1px solid #ffffff33;
+    border-radius: 22px;
+    padding: 16px;
+    box-shadow: 0 24px 48px #130f2466;
+}
+
+.hero-showcase-card img {
+    width: 100%;
+    height: 320px;
+    object-fit: cover;
+    border-radius: 15px;
+    background: #4a3b6f;
+}
+
+.eyebrow {
+    color: #5836ab;
+    background: var(--soft);
+    margin-bottom: 8px;
+    text-transform: uppercase;
+    letter-spacing: .06em;
+}
+
+.section-title {
+    font-size: clamp(1.75rem, 3vw, 2.5rem);
+    font-weight: 800;
+}
+
+.category-card, .benefit-card {
+    color: var(--bs-dark);
+    border: 1px solid #7350c921;
+    border-radius: 18px;
+    padding: 25px;
+    background: white;
+    box-shadow: 0 6px 20px #211d350b;
+    transition: transform .3s ease, box-shadow .3s ease, border-color .3s ease;
+}
+
+.category-card:hover, .category-card:focus-visible {
+    transform: translateY(-7px);
+    border-color: var(--bs-primary);
+    box-shadow: 0 18px 34px #7350c924;
+}
+
+.category-icon, .benefit-icon {
+    display: inline-flex;
+    width: 56px;
+    height: 56px;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.8rem;
+    font-weight: 700;
+    color: #5836ab;
+    background: linear-gradient(135deg, #ede4ff, #fff0dd);
+    border-radius: 15px;
+    margin-bottom: 16px;
+    transition: transform .3s ease, background .3s ease, color .3s ease;
+}
+
+.category-card:hover .category-icon, .category-card:focus-visible .category-icon {
+    transform: scale(1.08);
+    background: linear-gradient(135deg, var(--bs-primary), #b97940);
+    color: white;
+}
+
+.event-card {
+    border: 1px solid #211d3515;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 8px 24px #211d350f;
+    transition: transform .32s ease, box-shadow .32s ease, border-color .32s ease;
+}
+
+.event-card:hover {
+    transform: translateY(-8px);
+    border-color: #7350c965;
+    box-shadow: 0 22px 40px #7350c929;
+}
+
+.event-img-wrapper {
+    position: relative;
+    height: 210px;
+    overflow: hidden;
+    background: #e5dcef;
+}
+
+.event-img-wrapper img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform .45s ease;
+}
+
+.event-card:hover .event-img-wrapper img {
+    transform: scale(1.06);
+}
+
+.badge-category {
+    position: absolute;
+    top: 14px;
+    left: 14px;
+    padding: 7px 12px;
+}
+
+.event-date-pill {
+    position: absolute;
+    top: 14px;
+    right: 14px;
+    text-align: center;
+    line-height: 1.2;
+    background: linear-gradient(135deg, #211d35, #493969);
+    border: 1px solid #ffffff40;
+    border-radius: 13px;
+    padding: 7px 12px;
+    color: white;
+}
+
+.event-date-pill strong, .event-date-pill small {
+    display: block;
+}
+
+.event-date-pill strong {
+    color: var(--bs-secondary);
+    font-size: 1.2rem;
+}
+
+.event-price {
+    color: #5836ab;
+    font-size: 1.2rem;
+    font-weight: 800;
+}
+
+.featured-card {
+    border-radius: 25px;
+    overflow: hidden;
+    color: white;
+    background: linear-gradient(135deg, #211d35, #503b76);
+    box-shadow: 0 24px 48px #211d3529;
+}
+
+.featured-media {
+    overflow: hidden;
+}
+
+.featured-media img {
+    width: 100%;
+    height: 100%;
+    min-height: 340px;
+    object-fit: cover;
+    background: #4a3b6f;
+    transition: transform .45s ease;
+}
+
+.featured-media:hover img {
+    transform: scale(1.06);
+}
+
+.featured-meta {
+    background: #ffffff13;
+    border: 1px solid #ffffff25;
+    border-radius: 12px;
+    padding: 12px;
+    height: 100%;
+    font-size: .9rem;
+}
+
+.benefit-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 16px 32px #7350c91f;
+}
+
+.benefit-icon {
+    border-radius: 50%;
+}
+
+.organizer-banner {
+    background: linear-gradient(110deg, #7350c9f0, #211d35f3), url('https://images.unsplash.com/photo-1511578314322-379afb476865?auto=format&fit=crop&w=1600&q=80') center/cover;
+    color: white;
+    padding: 56px 20px;
+    border-radius: 24px;
+}
+
+.newsletter-box {
+    background: var(--bs-light);
+    border: 2px solid #7350c927;
+    border-radius: 24px;
+    padding: 40px 18px;
+}
+
+.newsletter-form {
+    max-width: 550px;
+}
+
+.newsletter-form .form-control {
+    border-radius: 50rem 0 0 50rem;
+    min-width: 0;
+    padding: .75rem 1rem;
+}
+
+.footer {
+    color: #d4cfe1;
+}
+
+.footer a:not(.navbar-brand) {
+    display: block;
+    color: #d4cfe1;
+    margin-bottom: 7px;
+    transition: color .25s ease;
+}
+
+.footer a:hover {
+    color: var(--bs-secondary);
+}
+
+.footer .social {
+    width: 34px;
+    height: 34px;
+    line-height: 32px;
+    border: 1px solid #ffffff40;
+    border-radius: 50%;
+    text-align: center;
+}
+
+@media (max-width: 767px) {
+    .hero-section {
+        padding: 48px 0;
+    }
+
+    .hero-showcase-card img {
+        height: 230px;
+    }
+
+    .featured-media img {
+        min-height: 240px;
+        max-height: 300px;
+    }
+
+    .newsletter-form .btn {
+        padding-inline: .8rem;
+    }
+
+}
+
+@media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after {
+        animation: none !important;
+        transition: none !important;
+        scroll-behavior: auto !important;
+    }
+
+}
